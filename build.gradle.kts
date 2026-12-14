@@ -4,7 +4,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 plugins {
     java
     id("org.jetbrains.intellij.platform") version "2.20.1"
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
     id("dev.detekt") version "2.0.0-alpha.7"
 }
 
